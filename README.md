@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:8b0000,100:c9a227&height=150&section=header&text=Vinay%20Pepakayala&fontSize=40&fontColor=ffffff&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:8b0000,100:c9a227&height=190&section=header&text=Vinay%20Pepakayala&fontSize=38&fontColor=ffffff&fontAlignY=45" width="100%" />
 
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
