@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:8b0000,100:c9a227&height=190&section=header&text=Vinay%20Pepakayala&fontSize=38&fontColor=ffffff&fontAlignY=45" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:0d1117,100:1c2128&height=190&section=header&text=Vinay%20Pepakayala&fontSize=38&fontColor=ffffff&fontAlignY=45" width="100%" />
 
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
@@ -13,8 +13,6 @@
 ### What is new
 
 <!-- RECENT:START -->
-- **vinay-852/onnxruntime** — PR #2 opened <sub>2026-11-09</sub>
-- **vinay-852/onnxruntime** — PR #1 opened <sub>2026-10-29</sub>
 <!-- RECENT:END -->
 
 ### Selected work
@@ -31,6 +29,6 @@ At JAGGAER I built the Langfuse-based observability layer that traces 100+ agent
 
 [LinkedIn](https://www.linkedin.com/in/vinaypepakayala) · [Hugging Face](https://huggingface.co/vinay-pepakayala)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c9a227,50:8b0000,100:0d1117&height=80&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c2128,50:0d1117,100:000000&height=80&section=footer" width="100%" />
 
 </div>
