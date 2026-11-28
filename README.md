@@ -33,8 +33,7 @@ I work on backend systems. Services that talk over queues, write to databases, a
 <p>
 <img src="https://github-readme-stats.vercel.app/api?username=vinay-852&show_icons=true&theme=radical&hide_border=true&bg_color=0b0b0b&title_color=c9a227&icon_color=c9a227" height="150" />
 <img src="https://streak-stats.demolab.com?user=vinay-852&theme=radical&hide_border=true&background=0b0b0b&ring=c9a227&fire=c9a227&currStreakLabel=c9a227" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinay-852&layout=compact&theme=radical&hide_border=true&bg_color=0b0b0b&title_color=c9a227" height="150" />
 </p>
-
-<img src="https://github-profile-trophy.vercel.app/?username=vinay-852&theme=onepiece&no-frame=true&no-bg=true&column=6&margin-w=8" />
 
 You can reach me on [LinkedIn](https://www.linkedin.com/in/vinaypepakayala).
