@@ -1,12 +1,18 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:8b0000,100:c9a227&height=140&section=header&text=Vinay%20Pepakayala&fontSize=38&fontColor=ffffff&fontAlignY=52" width="100%" />
+<div align="center">
 
-Backend systems in Java and Python. Hyderabad, India.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:8b0000,100:c9a227&height=150&section=header&text=Vinay%20Pepakayala&fontSize=40&fontColor=ffffff&fontAlignY=55" width="100%" />
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+
+</div>
 
 ### What is new
 
 <!-- RECENT:START -->
-- **vinay-852/onnxruntime** — PR #2 opened <sub>2026-11-09</sub>
-- **vinay-852/onnxruntime** — PR #1 opened <sub>2026-10-29</sub>
 <!-- RECENT:END -->
 
 ### Selected work
@@ -19,6 +25,10 @@ Backend systems in Java and Python. Hyderabad, India.
 
 At JAGGAER I built the Langfuse-based observability layer that traces 100+ agents for 10+ teams, and low-code tooling that cut agent build time from 5 days to 2-3 hours. Before that, Java/Spring services behind Oracle's Elastic Charging Engine. NIT Raipur, B.Tech ECE, 8.13/10.
 
+<div align="center">
+
 [LinkedIn](https://www.linkedin.com/in/vinaypepakayala) · [Hugging Face](https://huggingface.co/vinay-pepakayala)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c9a227,50:8b0000,100:0d1117&height=80&section=footer" width="100%" />
+
+</div>
