@@ -1,7 +1,7 @@
 name: recent
 
 # Rewrites the RECENT block in README.md from public GitHub activity.
-# Runs daily, and whenever this file or the script changes.
+# Daily, plus whenever the README, this file, or the script changes.
 
 on:
   schedule:
@@ -10,6 +10,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "README.md"
       - ".github/workflows/recent.yml"
       - "scripts/update_recent.py"
 
