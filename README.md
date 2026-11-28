@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b0b,50:8b0000,100:c9a227&height=210&section=header&text=VINAY%20PEPAKAYALA&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=backend%20engineer%20%C2%B7%20grand%20line&descAlignY=56&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=C9A227&center=true&vCenter=true&width=640&lines=Java+%C2%B7+Spring+Boot+%C2%B7+Kafka+%C2%B7+Kubernetes;open+source%3A+microsoft%2FSTL+%E2%80%94+merged;next+up%3A+ONNX+Runtime+fixes+upstream" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=C9A227&center=true&vCenter=true&width=780&lines=Java+%C2%B7+Spring+Boot+%C2%B7+Kafka+%C2%B7+Kubernetes;open+source%3A+microsoft%2FSTL+%E2%80%94+merged;next+up%3A+ONNX+Runtime+fixes+upstream" />
 
 <img src="https://img.shields.io/badge/WANTED-BACKEND%20ENGINEER-C9A227?style=for-the-badge&labelColor=0b0b0b" />
 
@@ -30,7 +30,5 @@ I work on backend systems. Services that talk over queues, write to databases, a
 <img src="https://github-readme-stats.vercel.app/api?username=vinay-852&show_icons=true&theme=radical&hide_border=true&bg_color=0b0b0b&title_color=c9a227&icon_color=c9a227" height="150" />
 <img src="https://streak-stats.demolab.com?user=vinay-852&theme=radical&hide_border=true&background=0b0b0b&ring=c9a227&fire=c9a227&currStreakLabel=c9a227" height="150" />
 </p>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vinay-852&theme=react-dark&hide_border=true&bg_color=0b0b0b&color=c9a227&line=c9a227&point=ffffff" width="100%" />
 
 You can reach me on [LinkedIn](https://www.linkedin.com/in/vinaypepakayala).
