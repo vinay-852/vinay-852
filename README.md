@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:8b0000,100:c9a227&height=220&section=header&text=Vinay%20Pepakayala&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=backend%20engineer%20%C2%B7%20open%20source&descAlignY=62&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:8b0000,100:c9a227&height=180&section=header&text=Vinay%20Pepakayala&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=backend%20engineer%20%C2%B7%20open%20source&descAlignY=64&descSize=16" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=C9A227&center=true&vCenter=true&width=700&lines=I+build+backend+systems;Java+%C2%B7+Spring+Boot+%C2%B7+Kafka+%C2%B7+Kubernetes;merged+into+microsoft%2FSTL" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=C9A227&center=true&vCenter=true&width=620&lines=I+build+backend+systems;Java+%C2%B7+Spring+Boot+%C2%B7+Kafka;merged+into+microsoft%2FSTL" />
 
 <img src="https://skillicons.dev/icons?i=java,spring,kafka,postgres,docker,kubernetes,python,cpp&theme=dark" />
 
-<br/><br/>
+<br/>
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="640" />
 
 </div>
 
@@ -24,10 +24,8 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vinay-852/vinay-852/output/snake-dark.svg" width="100%" />
-
 [LinkedIn](https://www.linkedin.com/in/vinaypepakayala)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c9a227,50:8b0000,100:0d1117&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c9a227,50:8b0000,100:0d1117&height=100&section=footer" width="100%" />
 
 </div>
