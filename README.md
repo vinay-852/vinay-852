@@ -13,7 +13,8 @@
 ### What is new
 
 <!-- RECENT:START -->
-- nothing public in the last 90 days
+- **microsoft/onnxruntime** — PR #34016 closed <sub>2026-12-15</sub>
+- **microsoft/onnxruntime** — PR #34605 opened <sub>2026-12-15</sub>
 <!-- RECENT:END -->
 
 ### Selected work
