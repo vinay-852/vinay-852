@@ -17,10 +17,10 @@
 <!-- RECENT:END -->
 
 ### Selected work
-
 - **[RTOPP](https://github.com/vinay-852/RTOPP)** — order platform where Spring Boot publishes to Kafka, an inventory service reserves stock, and a React dashboard follows the status. Java, PostgreSQL, Docker.
 - **[Steering_Angle_Prediction](https://github.com/vinay-852/Steering_Angle_Prediction)** — code for my ITI 2025 paper (Springer). CNN on 2K+ samples, R² 0.87, 182 ms on a Jetson Nano.
 - **[microsoft/STL #5464](https://github.com/microsoft/STL/pull/5464)** — merged. Toolset version macros for the May 2025 release.
+- **[microsoft/onnxruntime #33568](https://github.com/microsoft/onnxruntime/pull/33568)** — merged. Stops QLinearSoftmax from fusing when the input scale is non-positive, which silently collapsed the output to zeros.
 
 ### About
 
